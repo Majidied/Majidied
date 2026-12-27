@@ -22,19 +22,24 @@
 
 ---
 
-## 🏆 Verified AWS Certifications
+## 🏆 Verified Certifications
 
 <div align="center">
   <table>
     <tr>
-      <td align="center" valign="bottom" width="50%">
+      <td align="center" valign="bottom" width="33%">
         <a href="https://www.credly.com/badges/b96f9967-fff6-416f-ad25-89806bd90c0e/public_url" target="_blank">
           <img src="aws-certified-solutions-architect-associate.png" width="145" alt="AWS Certified Solutions Architect - Associate" />
         </a>
       </td>
-      <td align="center" valign="bottom" width="50%">
+      <td align="center" valign="bottom" width="33%">
         <a href="https://www.credly.com/badges/2b203ec5-b8d4-48f1-80ce-0fa2aefe6804/public_url" target="_blank">
           <img src="aws-certified-cloud-practitioner.png" width="145" alt="AWS Certified Cloud Practitioner" />
+        </a>
+      </td>
+      <td align="center" valign="bottom" width="33%">
+        <a href="https://www.credly.com/badges/b25da131-865e-4c71-a472-deb42aab879f/public_url" target="_blank">
+          <img src="hashicorp-certified-terraform-associate-004.png" width="145" alt="HashiCorp Certified: Terraform Associate (004)" />
         </a>
       </td>
     </tr>
@@ -53,9 +58,16 @@
         <br />
         <sub>Validation: CLF-C02 • Click badge to verify</sub>
       </td>
+      <td align="center" valign="top">
+        <a href="https://www.credly.com/badges/b25da131-865e-4c71-a472-deb42aab879f/public_url" target="_blank">
+          <small><b>HashiCorp Certified: Terraform Associate (004)</b></small>
+        </a>
+        <br />
+        <sub>Validation: HCTA0-004 • Click badge to verify</sub>
+      </td>
     </tr>
     <tr>
-      <td align="center" colspan="2">
+      <td align="center" colspan="3">
         <a href="https://alxafrica.com" target="_blank">
           <img src="https://img.shields.io/badge/ALX_SE-Back--end_Software_Engineering_Graduate-red?style=flat-square&logo=c&logoColor=white" alt="ALX Holberton" />
           <img src="https://img.shields.io/badge/ALX-Professional_Foundations_Certified-black?style=flat-square" alt="ALX PF" />
